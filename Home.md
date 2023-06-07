@@ -8,4 +8,5 @@ SETUP:
  - enter command colcon build in both terminals
  - Enter command . install/setup.bash in both terminals
  - launch the nodes by running the command ros2 launch mpc_controller rov_launch.py in both terminals
+
  The MPC's are now running on each of the sensing rigs.
